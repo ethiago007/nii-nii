@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- candles -->
+  <rect x="9" y="4" width="2" height="5" fill="#ffd966"/>
+  <rect x="15" y="2" width="2" height="7" fill="#ffd966"/>
+  <rect x="21" y="4" width="2" height="5" fill="#ffd966"/>
+  <!-- flames -->
+  <rect x="9" y="2" width="2" height="2" fill="#ff5c77"/>
+  <rect x="15" y="0" width="2" height="2" fill="#ff5c77"/>
+  <rect x="21" y="2" width="2" height="2" fill="#ff5c77"/>
+  <!-- top cake layer -->
+  <rect x="4" y="9" width="24" height="8" fill="#fff6e0"/>
+  <rect x="4" y="9" width="24" height="2" fill="#ff8fa3"/>
+  <!-- frosting drips top layer -->
+  <rect x="6" y="17" width="2" height="2" fill="#fff6e0"/>
+  <rect x="12" y="17" width="2" height="3" fill="#fff6e0"/>
+  <rect x="18" y="17" width="2" height="2" fill="#fff6e0"/>
+  <rect x="24" y="17" width="2" height="3" fill="#fff6e0"/>
+  <!-- bottom cake layer -->
+  <rect x="2" y="19" width="28" height="10" fill="#ffd966"/>
+  <rect x="2" y="19" width="28" height="2" fill="#ff5c77"/>
+  <!-- frosting drips bottom layer -->
+  <rect x="4" y="29" width="2" height="2" fill="#ffd966"/>
+  <rect x="10" y="29" width="2" height="3" fill="#ffd966"/>
+  <rect x="16" y="29" width="2" height="2" fill="#ffd966"/>
+  <rect x="22" y="29" width="2" height="3" fill="#ffd966"/>
+  <!-- pixel dots decoration -->
+  <rect x="7" y="22" width="2" height="2" fill="#ff8fa3"/>
+  <rect x="13" y="24" width="2" height="2" fill="#ff8fa3"/>
+  <rect x="19" y="22" width="2" height="2" fill="#ff8fa3"/>
+  <rect x="25" y="24" width="2" height="2" fill="#ff8fa3"/>
+  <!-- outline -->
+  <rect x="2" y="19" width="2" height="10" fill="#2c2c2a"/>
+  <rect x="28" y="19" width="2" height="10" fill="#2c2c2a"/>
+  <rect x="2" y="29" width="28" height="2" fill="#2c2c2a"/>
+  <rect x="4" y="9" width="2" height="10" fill="#2c2c2a"/>
+  <rect x="26" y="9" width="2" height="10" fill="#2c2c2a"/>
+  <rect x="4" y="9" width="24" height="2" fill="#2c2c2a"/>
+</svg>
