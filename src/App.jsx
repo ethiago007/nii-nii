@@ -322,8 +322,8 @@ So today, I just want you to sit back and let it be your turn. Let yourself be c
 
 Happy birthday. Here's to another year of you being exactly, wonderfully you.
 
-With love,
-Adio`;
+love,
+your cas`;
 
   const { out, done } = useTypewriter(letterText, 14, 400);
 
